@@ -27,7 +27,9 @@ s.show()
 (Assuming sample input Arjun)
 
 Enter the student's name: Arjun
+
 This is non-parameterized constructor
+
 Welcome Arjun
 ## Result
 Thus, the Python program to create a Student class with a default constructor (__init__) that accepts a student's name and displays a welcome message using the show method has been executed successfully.
